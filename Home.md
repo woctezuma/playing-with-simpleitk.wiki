@@ -1,1 +1,1 @@
-Welcome to the playing-with-simpleitk wiki!
+![Training](img/training.png)
